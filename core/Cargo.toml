@@ -33,3 +33,6 @@ windows-link = "0.2.1"
 [features]
 nightly = []
 deadlock_detection = ["petgraph", "backtrace"]
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("fluxos"))'] }
