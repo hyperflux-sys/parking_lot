@@ -80,6 +80,10 @@ cfg_select! {
         #[path = "linux.rs"]
         mod imp;
     }
+    target_os = "fluxos" => {
+        #[path = "fluxos.rs"]
+        mod imp;
+    }
     unix => {
         #[path = "unix.rs"]
         mod imp;
